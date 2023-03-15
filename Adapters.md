@@ -15,7 +15,7 @@ let saleAdapter = factory.createSale()
 
 The acquiring of each Adapter will check the ExpressPaySDK initialization status.
 
-The `fatalError("Akurateko SDK is not configured")` will be thrown in case of failed initialization.
+The `fatalError("ExpressPay SDK is not configured")` will be thrown in case of failed initialization.
 
 This is the list of all possible ExpressPay iOS SDK Adapters:
 
