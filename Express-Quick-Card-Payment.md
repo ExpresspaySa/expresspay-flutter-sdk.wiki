@@ -94,7 +94,7 @@ expressCardPay
     })
 ```
 
-**Step 7.1: Initialize/Start the Card Payment**
+**Step 7: Initialize/Start the Card Payment**
 > `.initialize(BuildContext context)`
 Facing Issue? [Call/Message](https://wa.me/966500409598) | [Email](mailto:a2zzuhaib@gmail.com)
 ```dart

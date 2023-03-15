@@ -122,20 +122,12 @@ expressApplePay
     })
 ```
 
-**Step 7: Initialize/Start the ApplePay Payment**
-> `.initialize(target:UIViewController, onError:@escaping ((Any) -> Void), onPresent:(() ->Void)?)`
-_This will present the ApplePay authentication sheet from bottom_  
+**Step 7: Initialize/Start the Card Payment**
+> `.initialize(BuildContext context)`
 Facing Issue? [Call/Message](https://wa.me/966500409598) | [Email](mailto:a2zzuhaib@gmail.com)
-```
-expressApplePay.initialize(
-    target: self, // UIViewController
-    onError: { errors in
-        <#code#>
-    },
-    onPresent: {
-        <#code#>
-    }
-)
+```dart
+expressApplePay
+    .initialize(context)
 ```
 
 [//]: # (`Optional` **Set Shipping Address**)
