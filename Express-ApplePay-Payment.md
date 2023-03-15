@@ -13,17 +13,17 @@ Before starting, the ApplePay implementation makes sure you have enabled the App
 
 
 **Step 1:  Create an instance of `ExpressApplePay`**
-```
-let expressApplePay = ExpressApplePay()
+```dart
+final expressApplePay = ExpressApplePay()
 ```
 
 
 **Step 2:  Create an instance of `ExpressPaySaleOrder`**
-```
+```dart
  /* Required */
-let order = ExpressPaySaleOrder(
-    id: UUID().uuidString,
-    amount: Double("0.10") ?? 0,
+final order = ExpresspaySaleOrder(
+    id:  ExpresspaySdk.instance.HELPER.generateUUID(),
+    amount: 0.10,
     currency: "SAR",
     description: "Test Order"
 )
@@ -31,24 +31,25 @@ let order = ExpressPaySaleOrder(
 
 
 **Step 3:  Create an instance of `ExpressPayPayerOptions` (Optional)**
-```
+```dart
 /*
 Optional
 [if you don't want to pass these detail keep it nil ]
 */
-let payerOptions = ExpressPayPayerOptions(
-    middleName: "Muhammd Iqbal",
-    birthdate: Foundation.Date.formatter.date(from: "1987-03-30"),
-    address2: "Hyderabad Pakistan",
-    state: "Sindh"
-) 
+final payerOptions = ExpresspayPayerOption( // Options
+    middleName: "Muhammad Iqbal",
+    birthdate: DateTime.parse("1987-03-30"),
+    address2: "King Fahad Road",
+    state: "Olaya"
+)
 ```
 
 
 **Step 4:  Create an instance of `ExpressPayPayer`**
-```
+```dart
 /* Required (all fields are mandatory except `options`)*/
-let payer = ExpressPayPayer(
+final payer = ExpresspayPayer(
+    ip: "66.249.64.248"
     firstName: "Zohaib",
     lastName: "Kambrani",
     address: "Riyadh Olaya KSA",
@@ -57,7 +58,7 @@ let payer = ExpressPayPayer(
     zip: "12271",
     email: "a2zzuhaib@gmail.com",
     phone: "+966500409598",
-    ip: "188.54.52.147", // Utils to fetch your public IP -> ExpressPayPublicIP
+    ip: "188.54.52.147", // Plugin to fetch your public IP -> https://pub.dev/packages/dart_ipify
     options: payerOptions // Optional
 )
 ```
@@ -70,43 +71,55 @@ The merchant identifier should be configured to the apple developer account and 
 - [ ] Important: Use the same developer account and merchant id.
 
 ```
-let APPLEPAY_MERCHANT_ID = "<your configured merchant it at apple developer account>"
+final APPLEPAY_MERCHANT_ID = "<your configured merchant it at apple developer account>"
 ```
 
 
 **Step 5: Set order, payer, payerOptions, merchant identifier details** to the `ExpressApplePay` instance.
-```
-expressApplePay
-    .set(order: order)
-    .set(payer: payer)
-    .set(applePayMerchantID: APPLEPAY_MERCHANT_ID)
+```dart
+expressCardPay
+    .setOrder(order)
+    .setPayer(payer)
+    .setApplePayMerchantID(APPLE_PAY_MERCHANT_ID)
 ```
 
 **Step 6: Set the callbacks** to the `ExpressApplePay` instance to notify you of the different statuses.
 
-> `.on(authentication:@escaping ((PKPayment) -> Void))`
+> `.onAuthentication(Function(Map response) callback)`
 _This will be called when the ApplePay verifies the user authentication by FaceID, TouchID or Passcode_
 ```
-expressApplePay.on(authentication: { auth in
-    <#code#>
-})
+expressApplePay
+    .onAuthentication((response){
+        print("onAuthentication.response ===> ${response.toString()}");    
+    })
 ```
 
 
-> `.on(transactionFailure:@escaping (([String:Any]) -> Void))`
-_This will be called when the process receive any type of failure during processing payment_  **(must inspect the 'res' before proceed)**
+> `onTransactionFailure(Function(Map response) callback)`
+_This will be called when the process receive any type of failure during processing payment_  **(must inspect the 'response' before proceed)**
 ```
-expressApplePay.on(transactionFailure: { res in
-    <#code#>
-})
+expressApplePay
+    .onTransactionFailure((response){
+        print("onTransactionSuccess.response ===> ${response.toString()}");
+    })
 ```
 
-> `.on(transactionSuccess:@escaping (([String:Any]) -> Void))`
-_This will be called when the process is completed with success status_ **(must inspect the 'res' before proceed)**
+> `.onTransactionSuccess(Function(Map response) callback)`
+_This will be called when the process is completed with success status_ **(must inspect the 'response' before proceed)**
 ```
-expressApplePay.on(transactionSuccess: { res in
-    <#code#>
-})
+expressApplePay
+    .onTransactionSuccess((response){
+        print("onTransactionSuccess.response ===> ${response.toString()}");
+    })
+```
+
+> `.onError(Function(Map response) callback)`
+_This will be called when the process is completed with success status_ **(must inspect the 'response' before proceed)**
+```
+expressApplePay
+    .onError((error){
+      print("onError.response ===> ${error.toString()}");
+    })
 ```
 
 **Step 7: Initialize/Start the ApplePay Payment**

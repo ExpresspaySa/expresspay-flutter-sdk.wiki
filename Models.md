@@ -1,4 +1,4 @@
-This page describes the ExpressPay iOS SDK Models.
+This page describes the ExpressPay Flutter SDK Models.
 
 ## Response
 

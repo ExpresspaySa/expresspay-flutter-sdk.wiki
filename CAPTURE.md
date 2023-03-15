@@ -1,4 +1,4 @@
-This page describes the ExpressPay iOS SDK CAPTURE Adapter.
+This page describes the ExpressPay Flutter SDK CAPTURE Adapter.
 
 ## Overview
 

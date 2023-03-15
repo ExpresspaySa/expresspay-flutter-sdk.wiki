@@ -1,4 +1,4 @@
-This page describes the ExpressPay iOS SDK GET_TRANS_STATUS Adapter.
+This page describes the ExpressPay Flutter SDK GET_TRANS_STATUS Adapter.
 
 ## Overview
 

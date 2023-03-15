@@ -1,4 +1,4 @@
-This page describes the ExpressPay iOS SDK RECURRING_SALE Adapter.
+This page describes the ExpressPay Flutter SDK RECURRING_SALE Adapter.
 
 ## Overview
 

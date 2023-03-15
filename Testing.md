@@ -1,4 +1,4 @@
-This page describes the ExpressPay iOS SDK Testing guide.
+This page describes the ExpressPay Flutter SDK Testing guide.
 
 > Please note, that all transactions will be processed using Test engine. 
 

@@ -1,4 +1,4 @@
-This page describes the ExpressPay iOS SDK Error Models.
+This page describes the ExpressPay Flutter SDK Error Models.
 
 ### 1. `ExpressPayError`
 

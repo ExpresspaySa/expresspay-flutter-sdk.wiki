@@ -1,4 +1,4 @@
-This page describes the ExpressPay iOS SDK Setup guide.
+This page describes the ExpressPay Flutter SDK Setup guide.
 
 ## 1. Info Setup
 
@@ -14,24 +14,21 @@ Where to get this information? Follow the [introduction guide](https://github.co
 
 ## 2. iOS Setup
 
-The ExpressPay iOS SDK credentials are the mirror of the Payment Platform fields. See above.
+The ExpressPay Flutter SDK credentials are the mirror of the Payment Platform fields. See above.
 
-1. Call the SDK initialization in the `AppDelegate`:
+1. Call the SDK initialization in the `main.dart` or any part of your code before start payment process:
 
-```swift
-func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
-    ...
-    let credentials = ExpressPayCredential(clientKey: "merchant-client-key",
-                                          clientPass: "merchant-client-pass",
-                                          paymentUrl: "merchant-payment-url")
-    ExpressPaySDK.config(credentials)
-    ...
-}
+```dart
+ExpresspaySdk.instance.config(
+key: MERCHANT_CLIENT_KEY, 
+password: MERCHANT_CLIENT_PASSWORD, 
+enableDebug: true
+);
 ```
 
 ### One more thing
 
-1. In case the SDK is not initialized the `fatalError("SDK is not configured")` will be thrown.
+1. In case the SDK is not initialized the SDK will through the exception `"SDK is not configured"`.
 
 2. To use the testing environment, please use [test cards](https://github.com/a2zZuhaib/expresspay-flutter-sdk/wiki/Testing).
 

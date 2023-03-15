@@ -1,4 +1,4 @@
-This page describes the ExpressPay iOS SDK SALE Adapter.
+This page describes the ExpressPay Flutter SDK SALE Adapter.
 
 ## Overview
 
@@ -21,28 +21,42 @@ If you want to send a payment for the specific sub-account (channel), you need t
 
 ```swift
 /**
- * @param termUrl3ds URL to which Customer should be returned after 3D-Secure. String up to 1024 characters.
  * @param auth indicates that transaction must be only authenticated, but not captured (AUTH or SALE).
  * @param callback the [ExpressPaySaleCallback].
  */
-func execute(order: ExpressPaySaleOrder,
-             card: ExpressPayCard,
-             payer: ExpressPayPayer,
-             termUrl3ds: String,
-             options: ExpressPaySaleOptions? = nil,
-             auth: Bool,
-             callback: @escaping ExpressPaySaleCallback) -> URLSessionDataTask
+void execute({
+    required ExpresspaySaleOrder order,
+    required ExpresspayCard card,
+    required ExpresspayPayer payer,
+    ExpresspaySaleOption? saleOption,
+    required bool isAuth,
+    required SaleResponseCallback? onResponse,
+    required Function(dynamic)? onFailure,
+    required Function(Map)? onResponseJSON,
+})
 ```
 
 If your account supports 3D-Secure, transaction result will be sent to your Notification URL. 
  
-2. The `ExpressPaySaleCallback` results:
-
-| Result | Description |
+1.1 The `SaleResponseCallback` callback methods:
+| Callback | Description |
 |-|-|
-| `ExpressPaySaleResult.success` | success result. |
-| `ExpressPaySaleResult.decline` | result with the decline reason. |
-| `ExpressPaySaleResult.recurring` | result with the recurring parameters. |
-| `ExpressPaySaleResult.secure3D` | result with the redirect parameters. |
+| `Function(ExpresspaySaleSuccess)` | success result callback. |
+| `Function(ExpresspaySaleDecline)` | decline result callback with the decline reason. |
+| `Function(ExpresspaySaleRecurring)` | recurring result callback with the recurring parameters. |
+| `Function(ExpresspaySaleRedirect)` | redirect result callback with the web redirect parameters. |
+| `Function(ExpresspaySale3DS)` | 3DS result callback with the secure 3DS redirect parameters. |
+| `Function(ExpresspayError)` | error result callback with the `ExpresspayError` class |
+
+1.2 The `onFailure(dynamic)` callback:
+   | Callback | Description |
+   |-|-|
+   | `Function(dynamic)` | result with any type or error it may be Map, String or Object |
+
+
+1.3 The `onResponseJSON(Map)` callback:
+   | Callback | Description |
+   |-|-|
+   | `onResponseJSON(Map)` | result with Map contains the actual response received from Platform|
 
 #### [Go to CAPTURE](https://github.com/a2zZuhaib/expresspay-flutter-sdk/wiki/CAPTURE)

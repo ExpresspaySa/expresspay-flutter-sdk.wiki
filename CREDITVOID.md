@@ -1,4 +1,4 @@
-This page describes the ExpressPay iOS SDK CREDITVOID Adapter.
+This page describes the ExpressPay Flutter SDK CREDITVOID Adapter.
 
 ## Overview
 
