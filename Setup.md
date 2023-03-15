@@ -31,7 +31,7 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 
 ### One more thing
 
-1. In case the SDK is not initialized the `fatalError("Akurateko SDK is not configured")` will be thrown.
+1. In case the SDK is not initialized the `fatalError("SDK is not configured")` will be thrown.
 
 2. To use the testing environment, please use [test cards](https://github.com/ExpresspaySa/expresspay-ios-sdk-framework/wiki/Testing).
 
