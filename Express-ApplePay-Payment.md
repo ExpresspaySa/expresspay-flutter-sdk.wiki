@@ -138,39 +138,69 @@ expressApplePay.initialize(
 )
 ```
 
-`Optional` **Set Shipping Address**
->`.set(shippingAddress:ExpressPayShippingAddress)`
-_This will allow you to pass shipping address_
-```
-expressApplePay.set(
-    shippingAddress: ExpressPayShippingAddress(
-        name: "Zohaib Kambrani",
-        address: "Riyadh Saudi Arabia",
-        email: "zikambrani@gmail.com",
-        phone: "+966500409598"
-    )
-)
-```
+[//]: # (`Optional` **Set Shipping Address**)
 
+[//]: # (>`.set&#40;shippingAddress:ExpressPayShippingAddress&#41;`)
 
-`Optional` **Set Merchant Capability**
->`.set(merchantCapability:PKMerchantCapability)`
-_This will allow you to set merchantCapability to ApplePay PKPaymentRequest_
-```
-expressApplePay.set(
-    merchantCapability: .capability3DS
-)
-```
+[//]: # (_This will allow you to pass shipping address_)
 
-`Optional` **Add Purchase Item**
->`.addPurchaseItem(label:String, amount:Double, type:PKPaymentSummaryItemType)`
-_This will allow you to add purchase item to ApplePay PKPaymentRequest_ `.final or .pending`
-```
-expressApplePay.addPurchaseItem(
-    label: "Item Name",
-    amount: 0.10,
-    type: .final
-)
-```
+[//]: # (```)
+
+[//]: # (expressApplePay.set&#40;)
+
+[//]: # (    shippingAddress: ExpressPayShippingAddress&#40;)
+
+[//]: # (        name: "Zohaib Kambrani",)
+
+[//]: # (        address: "Riyadh Saudi Arabia",)
+
+[//]: # (        email: "zikambrani@gmail.com",)
+
+[//]: # (        phone: "+966500409598")
+
+[//]: # (    &#41;)
+
+[//]: # (&#41;)
+
+[//]: # (```)
+
+[//]: # ()
+[//]: # ()
+[//]: # (`Optional` **Set Merchant Capability**)
+
+[//]: # (>`.set&#40;merchantCapability:PKMerchantCapability&#41;`)
+
+[//]: # (_This will allow you to set merchantCapability to ApplePay PKPaymentRequest_)
+
+[//]: # (```)
+
+[//]: # (expressApplePay.set&#40;)
+
+[//]: # (    merchantCapability: .capability3DS)
+
+[//]: # (&#41;)
+
+[//]: # (```)
+
+[//]: # ()
+[//]: # (`Optional` **Add Purchase Item**)
+
+[//]: # (>`.addPurchaseItem&#40;label:String, amount:Double, type:PKPaymentSummaryItemType&#41;`)
+
+[//]: # (_This will allow you to add purchase item to ApplePay PKPaymentRequest_ `.final or .pending`)
+
+[//]: # (```)
+
+[//]: # (expressApplePay.addPurchaseItem&#40;)
+
+[//]: # (    label: "Item Name",)
+
+[//]: # (    amount: 0.10,)
+
+[//]: # (    type: .final)
+
+[//]: # (&#41;)
+
+[//]: # (```)
 
 ---
