@@ -13,7 +13,7 @@ If you want to make AUTH transaction, you need to use parameter auth with value 
 
 If you want to send a payment for the specific sub-account (channel), you need to use channel_id, that specified in your Payment Platform account settings. 
 
-![](https://github.com/ExpresspaySa/expresspay-android-sdk/blob/master/media/sale.gif)
+![](https://github.com/a2zZuhaib/expresspay-flutter-sdk/blob/master/media/sale.gif)
 
 ## SALE
 
@@ -45,4 +45,4 @@ If your account supports 3D-Secure, transaction result will be sent to your Noti
 | `ExpressPaySaleResult.recurring` | result with the recurring parameters. |
 | `ExpressPaySaleResult.secure3D` | result with the redirect parameters. |
 
-#### [Go to CAPTURE](https://github.com/ExpresspaySa/expresspay-ios-sdk-framework/wiki/CAPTURE)
+#### [Go to CAPTURE](https://github.com/a2zZuhaib/expresspay-flutter-sdk/wiki/CAPTURE)

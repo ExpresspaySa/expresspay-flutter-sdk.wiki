@@ -10,7 +10,7 @@ You should get the following information from the administrator to begin working
 | CLIENT_PASS | Password for Client authentication in Payment Platform (used for calculating hash parameter) |
 | PAYMENT_URL | URL to request the Payment Platform | 
 
-Where to get this information? Follow the [introduction guide](https://github.com/ExpresspaySa/expresspay-ios-sdk-framework/wiki/Introduction).
+Where to get this information? Follow the [introduction guide](https://github.com/a2zZuhaib/expresspay-flutter-sdk/wiki/Introduction).
 
 ## 2. iOS Setup
 
@@ -33,6 +33,6 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 
 1. In case the SDK is not initialized the `fatalError("SDK is not configured")` will be thrown.
 
-2. To use the testing environment, please use [test cards](https://github.com/ExpresspaySa/expresspay-ios-sdk-framework/wiki/Testing).
+2. To use the testing environment, please use [test cards](https://github.com/a2zZuhaib/expresspay-flutter-sdk/wiki/Testing).
 
-#### [Go to Adapters](https://github.com/ExpresspaySa/expresspay-ios-sdk-framework/wiki/Adapters)
+#### [Go to Adapters](https://github.com/a2zZuhaib/expresspay-flutter-sdk/wiki/Adapters)

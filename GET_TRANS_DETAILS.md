@@ -4,7 +4,7 @@ This page describes the ExpressPay iOS SDK GET_TRANS_DETAILS Adapter.
 
 Gets all history of transactions by the order.
 
-![](https://github.com/ExpresspaySa/expresspay-android-sdk/blob/master/media/get-trans-details.gif)
+![](https://github.com/a2zZuhaib/expresspay-flutter-sdk/blob/master/media/get-trans-details.gif)
 
 ## GET_TRANS_DETAILS
 
@@ -42,4 +42,4 @@ func execute(transactionId: String,
 |-|-|
 | `ExpressPayGetTransactionDetailsResult.success` | success result. |
 
-#### [Go to RECURRING_SALE](https://github.com/ExpresspaySa/expresspay-ios-sdk-framework/wiki/RECURRING_SALE)
+#### [Go to RECURRING_SALE](https://github.com/a2zZuhaib/expresspay-flutter-sdk/wiki/RECURRING_SALE)

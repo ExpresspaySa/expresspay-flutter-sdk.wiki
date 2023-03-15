@@ -8,7 +8,7 @@ CREDITVOID request is used to complete both REFUND and REVERSAL transactions:
 - REFUND transaction is used to return funds to card account, previously submitted by SALE or CAPTURE transactions.  
   
 
-![](https://github.com/ExpresspaySa/expresspay-android-sdk/blob/master/media/creditvoid.gif)
+![](https://github.com/a2zZuhaib/expresspay-flutter-sdk/blob/master/media/creditvoid.gif)
 
 ## CREDITVOID 
 
@@ -49,4 +49,4 @@ func execute(transactionId: String,
 |-|-|
 | `ExpressPayCreditvoidResult.success` | success result. |
 
-#### [Go to GET_TRANS_STATUS](https://github.com/ExpresspaySa/expresspay-ios-sdk-framework/wiki/GET_TRANS_STATUS)
+#### [Go to GET_TRANS_STATUS](https://github.com/a2zZuhaib/expresspay-flutter-sdk/wiki/GET_TRANS_STATUS)

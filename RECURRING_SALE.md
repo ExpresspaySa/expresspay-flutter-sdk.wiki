@@ -6,7 +6,7 @@ Recurring payments are commonly used to create new transactions based on already
  
 RECURRING_SALE request has same logic as SALE request, the only difference is that you need to provide primary transaction id, and this request will create a secondary transaction with previously used cardholder data from primary transaction. 
 
-![](https://github.com/ExpresspaySa/expresspay-android-sdk/blob/master/media/recurring-sale.gif)
+![](https://github.com/a2zZuhaib/expresspay-flutter-sdk/blob/master/media/recurring-sale.gif)
 
 ## RECURRING_SALE
 
@@ -53,4 +53,4 @@ Response from Payment Platform is the same as by SALE command, except for the va
 | `ExpressPaySaleResult.recurring` | result with the recurring parameters. |
 | `ExpressPaySaleResult.secure3D` | result with the redirect parameters. |
 
-#### [Go to SALE](https://github.com/ExpresspaySa/expresspay-ios-sdk-framework/wiki/SALE)
+#### [Go to SALE](https://github.com/a2zZuhaib/expresspay-flutter-sdk/wiki/SALE)

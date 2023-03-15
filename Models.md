@@ -16,7 +16,7 @@ Basically, it is a `enum` with the different types of a result model inside.
 
 ### 3. `ExpressPayError`
 
-The payment error data model. [Read more about errors](https://github.com/ExpresspaySa/expresspay-ios-sdk-framework/wiki/Errors).
+The payment error data model. [Read more about errors](https://github.com/a2zZuhaib/expresspay-flutter-sdk/wiki/Errors).
 
 ## Request
 
@@ -31,7 +31,7 @@ The payment error data model. [Read more about errors](https://github.com/Expres
 
 Before the request, a card will be automatically validated and formatted.
 
-To use the testing environment, please use [test cards](https://github.com/ExpresspaySa/expresspay-ios-sdk-framework/wiki/Testing).
+To use the testing environment, please use [test cards](https://github.com/a2zZuhaib/expresspay-flutter-sdk/wiki/Testing).
 
 ### 2. `ExpressPayRecurringOptions`
 
@@ -87,4 +87,4 @@ Hash is signature rule used either to validate your requests to payment platform
 - `md5(strtoupper(strrev(email).CLIENT_PASS.strrev(substr(card_number,0,6).substr(card_number,-4))))`
 - `md5(strtoupper(strrev(email).CLIENT_PASS.trans_id.strrev(substr(card_number,0,6).substr(card_number,-4))))`
 
-#### [Go to Errors](https://github.com/ExpresspaySa/expresspay-ios-sdk-framework/wiki/Errors)
+#### [Go to Errors](https://github.com/a2zZuhaib/expresspay-flutter-sdk/wiki/Errors)

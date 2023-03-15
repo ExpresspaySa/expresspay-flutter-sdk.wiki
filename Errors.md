@@ -127,4 +127,4 @@ This page describes the ExpressPay iOS SDK Error Models.
 }
 ```
 
-#### [Go to Testing](https://github.com/ExpresspaySa/expresspay-ios-sdk-framework/wiki/Testing)
+#### [Go to Testing](https://github.com/a2zZuhaib/expresspay-flutter-sdk/wiki/Testing)

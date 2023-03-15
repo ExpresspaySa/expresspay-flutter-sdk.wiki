@@ -39,4 +39,4 @@ This card number and card expiration date must be used for testing unsuccessful 
 - Response on VERIFY request: "action": "SALE", "result": "REDIRECT", "status": "3DS".
 - After return from ACS: "action": "SALE", "result": "DECLINED", "status": "DECLINED".
 
-#### [Go to Home](https://github.com/ExpresspaySa/expresspay-ios-sdk-framework/wiki)
+#### [Go to Home](https://github.com/a2zZuhaib/expresspay-flutter-sdk/wiki)

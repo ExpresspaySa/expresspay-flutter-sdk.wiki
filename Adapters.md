@@ -21,11 +21,11 @@ This is the list of all possible ExpressPay iOS SDK Adapters:
 
 | Adapter | Description |
 |-|-|
-| [`ExpressPaySaleAdapter`](https://github.com/ExpresspaySa/expresspay-ios-sdk-framework/wiki/SALE) | Creates SALE or AUTH transaction |
-| [`ExpressPayCaptureAdapter`](https://github.com/ExpresspaySa/expresspay-ios-sdk-framework/wiki/CAPTURE) | Creates CAPTURE transaction |
-| [`ExpressPayCreditvoidAdapter`](https://github.com/ExpresspaySa/expresspay-ios-sdk-framework/wiki/CREDITVOID) | Creates REVERSAL or REFUND transaction |
-| [`ExpressPayGetTransactionStatusAdapter`](https://github.com/ExpresspaySa/expresspay-ios-sdk-framework/wiki/GET_TRANS_STATUS) | Gets status of the transaction in Payment Platform |
-| [`ExpressPayGetTransactionDetailsAdapter`](https://github.com/ExpresspaySa/expresspay-ios-sdk-framework/wiki/GET_TRANS_DETAILS) | Gets details of the order from Payment platform |
-| [`ExpressPayRecurringSaleAdapter`](https://github.com/ExpresspaySa/expresspay-ios-sdk-framework/wiki/RECURRING_SALE) | Creates SALE or AUTH transaction using previously used cardholder data |
+| [`ExpressPaySaleAdapter`](https://github.com/a2zZuhaib/expresspay-flutter-sdk/wiki/SALE) | Creates SALE or AUTH transaction |
+| [`ExpressPayCaptureAdapter`](https://github.com/a2zZuhaib/expresspay-flutter-sdk/wiki/CAPTURE) | Creates CAPTURE transaction |
+| [`ExpressPayCreditvoidAdapter`](https://github.com/a2zZuhaib/expresspay-flutter-sdk/wiki/CREDITVOID) | Creates REVERSAL or REFUND transaction |
+| [`ExpressPayGetTransactionStatusAdapter`](https://github.com/a2zZuhaib/expresspay-flutter-sdk/wiki/GET_TRANS_STATUS) | Gets status of the transaction in Payment Platform |
+| [`ExpressPayGetTransactionDetailsAdapter`](https://github.com/a2zZuhaib/expresspay-flutter-sdk/wiki/GET_TRANS_DETAILS) | Gets details of the order from Payment platform |
+| [`ExpressPayRecurringSaleAdapter`](https://github.com/a2zZuhaib/expresspay-flutter-sdk/wiki/RECURRING_SALE) | Creates SALE or AUTH transaction using previously used cardholder data |
 
-#### [Go to Models](https://github.com/ExpresspaySa/expresspay-ios-sdk-framework/wiki/Models)
+#### [Go to Models](https://github.com/a2zZuhaib/expresspay-flutter-sdk/wiki/Models)

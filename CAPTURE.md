@@ -6,7 +6,7 @@ CAPTURE request is used to submit previously authorized transaction (created by 
 
 Hold funds will be transferred to Merchants account. 
 
-![](https://github.com/ExpresspaySa/expresspay-android-sdk/blob/master/media/capture.gif)
+![](https://github.com/a2zZuhaib/expresspay-flutter-sdk/blob/master/media/capture.gif)
 
 ## CAPTURE
 
@@ -48,4 +48,4 @@ func execute(transactionId: String,
 | `ExpressPayCaptureResult.success` | success result. |
 | `ExpressPayCaptureResult.decline` | result with the decline reason. |
 
-#### [Go to CREDITVOID](https://github.com/ExpresspaySa/expresspay-ios-sdk-framework/wiki/CREDITVOID)
+#### [Go to CREDITVOID](https://github.com/a2zZuhaib/expresspay-flutter-sdk/wiki/CREDITVOID)
