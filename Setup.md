@@ -8,7 +8,6 @@ You should get the following information from the administrator to begin working
 |-|-|
 | CLIENT_KEY | Unique key to identifying the account in Payment Platform (used as request parameter) |
 | CLIENT_PASS | Password for Client authentication in Payment Platform (used for calculating hash parameter) |
-| PAYMENT_URL | URL to request the Payment Platform | 
 
 Where to get this information? Follow the [introduction guide](https://github.com/a2zZuhaib/expresspay-flutter-sdk/wiki/Introduction).
 
