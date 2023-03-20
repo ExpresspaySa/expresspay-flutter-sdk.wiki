@@ -19,9 +19,9 @@ The ExpressPay Flutter SDK credentials are the mirror of the Payment Platform fi
 
 ```dart
 ExpresspaySdk.instance.config(
-key: MERCHANT_CLIENT_KEY, 
-password: MERCHANT_CLIENT_PASSWORD, 
-enableDebug: true
+  key: MERCHANT_CLIENT_KEY, 
+  password: MERCHANT_CLIENT_PASSWORD, 
+  enableDebug: true
 );
 ```
 
