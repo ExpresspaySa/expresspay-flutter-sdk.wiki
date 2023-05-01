@@ -85,7 +85,7 @@ expressCardPay
 
 > `.onError(Function(dynamic response) callback)`
 _This will be called when the process receives any type of failure during processing payment_  **(must inspect the 'response' before proceeding)**
-Facing Issue? [Call/Message](https://wa.me/966500409598) | [Email](mailto:a2zzuhaib@gmail.com)
+Facing Issue? [Call/Message](https://wa.me/966500409598) | [Email](mailto:adnanh@expresspay.sa)
 ```dart
 expressCardPay
     .onError((error){
@@ -95,7 +95,7 @@ expressCardPay
 
 **Step 7: Initialize/Start the Card Payment**
 > `.initialize(BuildContext context)`
-Facing Issue? [Call/Message](https://wa.me/966500409598) | [Email](mailto:a2zzuhaib@gmail.com)
+Facing Issue? [Call/Message](https://wa.me/966500409598) | [Email](mailto:adnanh@expresspay.sa)
 ```dart
 expressCardPay
     .initialize(context)
