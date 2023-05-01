@@ -43,7 +43,6 @@ final payerOptions = ExpresspayPayerOption( // Options
 ```dart
 /* Required (all fields are mandatory except `options`)*/
 final payer = ExpresspayPayer(
-    ip: "66.249.64.248"
     firstName: "Zohaib",
     lastName: "Kambrani",
     address: "Riyadh Olaya KSA",
