@@ -50,14 +50,14 @@ final payerOptions = ExpresspayPayerOption( // Options
 /* Required (all fields are mandatory except `options`)*/
 final payer = ExpresspayPayer(
     ip: "66.249.64.248"
-    firstName: "Zohaib",
-    lastName: "Kambrani",
+    firstName: "Demo",
+    lastName: "User",
     address: "Riyadh Olaya KSA",
     country: "SA",
     city: "Riyadh",
     zip: "12271",
-    email: "a2zzuhaib@gmail.com",
-    phone: "+966500409598",
+    email: "abc1234@gmail.com",
+    phone: "+966500400000",
     ip: "188.54.52.147", // Plugin to fetch your public IP -> https://pub.dev/packages/dart_ipify
     options: payerOptions // Optional
 )
@@ -124,7 +124,6 @@ expressApplePay
 
 **Step 7: Initialize/Start the Card Payment**
 > `.initialize(BuildContext context)`
-Facing Issue? [Call/Message](https://wa.me/966500409598) | [Email](mailto:a2zzuhaib@gmail.com)
 ```dart
 expressApplePay
     .initialize(context)
@@ -142,13 +141,13 @@ expressApplePay
 
 [//]: # (    shippingAddress: ExpressPayShippingAddress&#40;)
 
-[//]: # (        name: "Zohaib Kambrani",)
+[//]: # (        name: "Demo User",)
 
 [//]: # (        address: "Riyadh Saudi Arabia",)
 
-[//]: # (        email: "zikambrani@gmail.com",)
+[//]: # (        email: "abc12345@gmail.com",)
 
-[//]: # (        phone: "+966500409598")
+[//]: # (        phone: "+966500400000")
 
 [//]: # (    &#41;)
 
